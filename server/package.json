@@ -1,0 +1,15 @@
+{
+  "name": "internship-finder-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Search pipeline and API for internship-finder. Uses TinyFish Search, Fetch and Agent on the live web.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.6"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test"
+  }
+}

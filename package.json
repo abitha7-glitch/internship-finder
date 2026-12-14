@@ -1,0 +1,19 @@
+{
+  "name": "internship-finder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Finds open internships that fit a student's skills by searching and reading the live web with TinyFish.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "postinstall": "npm install --prefix frontend",
+    "dev": "node scripts/dev.mjs",
+    "build": "npm run build --prefix frontend",
+    "start": "node server/src/index.js",
+    "test": "npm test --prefix server",
+    "lint": "npm run lint --prefix frontend"
+  }
+}
